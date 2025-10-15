@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Todo", "Todo\Todo.csproj", "{C85FDFA6-887C-4D6B-ABAA-62382ECED4D0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docker", "Docker", "{28E486E6-7356-4A72-A7CF-357867BAE8DB}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yml = compose.yml
+		.env = .env
+		.gitignore = .gitignore
+		.env.example = .env.example
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{C210CF87-BC80-4D4F-B74E-86AC76C341FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C85FDFA6-887C-4D6B-ABAA-62382ECED4D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C85FDFA6-887C-4D6B-ABAA-62382ECED4D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C85FDFA6-887C-4D6B-ABAA-62382ECED4D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C85FDFA6-887C-4D6B-ABAA-62382ECED4D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C210CF87-BC80-4D4F-B74E-86AC76C341FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C210CF87-BC80-4D4F-B74E-86AC76C341FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C210CF87-BC80-4D4F-B74E-86AC76C341FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C210CF87-BC80-4D4F-B74E-86AC76C341FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+	EndGlobalSection
+EndGlobal
